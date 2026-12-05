@@ -1,1 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painting &amp; Waterproofing in Bhopal | Paint Hub</title>
+<meta name="description" content="Paint Hub, Bhopal. Painting, texture finishes and waterproofing by experienced painters. Free site visit.">
+<link rel="icon" href="assets/image-1.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#16181d; --muted:#656b78; --line:#e8e8ea; --soft:#f6f5f2;
+  --orange:#ff8a12; --red:#f2481c; --blue:#1b5e9b;
+  --head:'Oswald','Arial Narrow',Arial,sans-serif;
+  --body:'Inter',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:var(--body);color:var(--ink);background:#fff;line-height:1.55;font-size:16px;padding-bottom:76px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.1;letter-spacing:.2px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{height:40px;width:auto;display:block}
+.brand span{font-family:var(--head);font-weight:700;font-size:26px;letter-spacing:1px;text-transform:uppercase;line-height:1}
+nav{display:flex;align-items:center;gap:26px;font-weight:500;font-size:15px}
+nav a:hover{color:var(--blue)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:12px;font-weight:600;font-size:16px;border:2px solid transparent;cursor:pointer}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:#000}
+.btn-ghost{border-color:var(--ink);color:var(--ink);background:#fff}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn-sm{padding:10px 18px;font-size:15px}
+
+.hero{padding:44px 0 36px}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:44px;align-items:center}
+.eyebrow{font-weight:600;font-size:14px;color:var(--red);letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+.hero h1{font-size:clamp(40px,6vw,66px);text-transform:uppercase;margin-bottom:16px}
+.hero p.sub{font-size:18px;color:var(--muted);max-width:40ch;margin-bottom:26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-size:14.5px;font-weight:500;padding:0}
+.facts li{list-style:none;display:flex;align-items:center;gap:8px}
+.facts li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--orange)}
+.hero-img{border-radius:22px;overflow:hidden;position:relative;background:var(--soft);aspect-ratio:4/3.3}
+.hero-img img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-img::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(90deg,var(--orange) 0 33.3%,var(--red) 33.3% 66.6%,var(--blue) 66.6%)}
+
+section{padding:56px 0}
+h2.title{font-size:clamp(30px,4.4vw,42px);text-transform:uppercase;margin-bottom:8px}
+.lead{color:var(--muted);margin-bottom:28px;max-width:56ch}
+
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.svc{background:var(--soft);border-radius:18px;padding:22px 20px 24px;display:flex;flex-direction:column;gap:14px;min-height:150px;transition:transform .18s,background .18s}
+.svc:nth-child(5){grid-column:span 2}
+.svc:hover{transform:translateY(-3px);background:#fff;box-shadow:0 10px 30px rgba(22,24,29,.08)}
+.svc svg{width:34px;height:34px;stroke:var(--ink);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:21px;text-transform:uppercase;margin-top:auto}
+.svc p{font-size:14.5px;color:var(--muted);margin-top:-8px}
+
+.work{background:var(--ink);color:#fff}
+.work .lead{color:#b4b8c2}
+.reels{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 10px;margin:0 -20px;-webkit-overflow-scrolling:touch}
+.reel{flex:0 0 min(260px,72vw);scroll-snap-align:start}
+.reel video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:18px;background:#000}
+.reel h3{font-size:19px;margin:12px 2px 2px;text-transform:uppercase;font-weight:500}
+.reel p{font-size:14px;color:#b4b8c2;margin:0 2px}
+.reels::-webkit-scrollbar{height:6px}.reels::-webkit-scrollbar-thumb{background:#3a3e48;border-radius:6px}
+
+.brands{padding:34px 0;border-bottom:1px solid var(--line)}
+.brands .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 30px}
+.brands b{font-family:var(--head);font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-size:14px}
+.brands span{font-family:var(--head);font-size:21px;font-weight:600;color:#3b3f49}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s}
+.step{border-top:3px solid var(--ink);padding-top:16px;counter-increment:s}
+.step:nth-child(1){border-color:var(--orange)}.step:nth-child(2){border-color:var(--red)}.step:nth-child(3){border-color:var(--blue)}
+.step::before{content:"0" counter(s);font-family:var(--head);font-size:30px;font-weight:600;display:block;margin-bottom:6px}
+.step h3{font-size:20px;text-transform:uppercase;margin-bottom:4px}
+.step p{font-size:14.5px;color:var(--muted)}
+
+.trial-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:start}
+.stage{position:relative;border-radius:20px;overflow:hidden;background:var(--soft)}
+.stage canvas{display:block;width:100%;height:auto}
+.chosen{position:absolute;left:12px;bottom:12px;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.95);border-radius:999px;padding:7px 16px 7px 8px;font-weight:600;font-size:14px;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.chosen i{width:26px;height:26px;border-radius:50%;border:1px solid rgba(0,0,0,.2);background:#fff;display:block}
+.chosen small{font-weight:500;color:var(--muted);margin-left:2px}
+.q{width:100%;padding:11px 14px;border:1px solid rgba(0,0,0,.2);border-radius:12px;font:inherit;font-size:15px;margin-bottom:6px}.cnt{font-size:13px;color:var(--muted);margin:0 0 10px}#hexin{width:96px;padding:6px 8px;border:1px solid rgba(0,0,0,.2);border-radius:8px;font:inherit;font-size:14px;text-transform:uppercase}
+.trial-grid>*,.pick{min-width:0}
+.pal .sw{padding:5px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chips button{flex:none;display:flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;border:1px solid rgba(0,0,0,.2);background:#fff;font:inherit;font-size:14px;cursor:pointer;white-space:nowrap}.chips button i{width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.2);display:block}.chips button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}.chips.tone button{padding:6px 16px}.pal{max-height:none!important}.sw button{width:42px;height:42px}#cmp{touch-action:none;user-select:none}
+.pal{display:grid;gap:16px;max-height:560px;overflow:auto;padding-right:6px}
+.fam b{display:block;font-family:var(--head);font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-size:13px;margin-bottom:8px}
+.sw{display:flex;flex-wrap:wrap;gap:9px}
+.sw button{width:40px;height:40px;border-radius:50%;border:1px solid rgba(0,0,0,.18);cursor:pointer;padding:0;transition:transform .12s}
+.sw button:hover{transform:scale(1.12)}
+.sw button[aria-pressed="true"]{outline:3px solid var(--ink);outline-offset:2px}
+.trial-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;align-items:center}
+.custom{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;border:2px solid var(--ink);border-radius:12px;padding:6px 14px 6px 8px;cursor:pointer;background:#fff}
+.custom input{width:34px;height:34px;border:0;padding:0;background:none;cursor:pointer}
+.note{font-size:13.5px;color:var(--muted);margin-top:14px}
+.about-main{display:flex;gap:28px;align-items:center}.about-photo{flex:none;width:210px;height:210px;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 10px 28px rgba(0,0,0,.15)}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:36px;align-items:center}
+.cities{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.cities b{width:100%;font-family:var(--head);font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-size:14px}
+.cities span{font-family:var(--head);font-size:26px;font-weight:600;text-transform:uppercase;padding:10px 20px;border-radius:12px;background:#fff;border:2px solid var(--ink)}
+.li-top{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:12px;color:#fff;background:#0A66C2}.li-top:hover,.btn-li:hover{filter:brightness(1.1)}.btn-li{background:#0A66C2;color:#fff}.bar .btn-li{flex:0 0 52px;padding:13px 0}
+.ig-top{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:12px;color:#fff;background:linear-gradient(45deg,#ff8a12,#f2481c 55%,#c2185b)}
+.ig-top:hover{filter:brightness(1.08)}
+.btn-ig{background:linear-gradient(45deg,#ff8a12,#f2481c 55%,#c2185b);color:#fff}
+.btn-ig:hover{filter:brightness(1.08)}
+.bar .btn-ig{flex:0 0 52px;padding:13px 0}
+.menu{position:relative}
+.menu-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;border:2px solid var(--ink);background:#fff;font:600 15px var(--body);cursor:pointer}
+.menu-btn i{display:block;width:16px;height:2px;background:var(--ink);box-shadow:0 5px 0 var(--ink),0 -5px 0 var(--ink)}
+.menu-panel{position:absolute;right:0;top:calc(100% + 10px);width:260px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 50px rgba(22,24,29,.18);padding:10px;display:none;z-index:40}
+.menu.open .menu-panel{display:block}
+.menu-panel a{display:flex;justify-content:space-between;align-items:center;padding:14px 14px;border-radius:12px;font-family:var(--head);font-size:22px;text-transform:uppercase;font-weight:500}
+.menu-panel a::after{content:"\2192";font-family:var(--body);color:var(--muted)}
+.menu-panel a:hover{background:var(--soft)}
+.menu-panel a.hot{background:var(--ink);color:#fff;margin-bottom:6px}
+.menu-panel a.hot::after{color:#fff}
+.faq{max-width:760px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:600;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;line-height:1;font-weight:400}
+details[open] summary::after{content:"\2212"}
+details p{padding:0 0 18px;color:var(--muted)}
+
+.contact{background:var(--soft)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.contact img.full{width:min(100%,380px);height:auto;display:block;justify-self:center}
+.who{margin:18px 0 22px;display:grid;gap:4px}
+.who b{font-size:20px}
+.who a{color:var(--blue);font-weight:600}
+footer{padding:22px 0;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:10px}
+.bar .btn{flex:1;padding:13px}
+
+@media (max-width:860px){
+  .trial-grid{grid-template-columns:1fr}
+  .trial-grid{gap:12px}.trial-grid>div:first-child{display:contents}.trial-grid .stage{position:sticky;top:64px;z-index:6;order:1;box-shadow:0 8px 20px rgba(0,0,0,.12)}.trial-grid .trial-actions{order:2}.trial-grid .pick{order:3}.trial-grid .note{order:4}
+  .pal{max-height:none;overflow:visible}
+  .about{grid-template-columns:1fr}
+  .about-main{flex-direction:column;align-items:flex-start}.about-photo{width:150px;height:150px}
+  .hero .wrap,.contact .wrap{grid-template-columns:1fr}
+  .services{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr);gap:26px 14px}
+  .ig-top,.li-top,nav>a.btn{display:none}
+  .brand{min-width:0}
+  .brand img{height:34px}
+  .brand span{font-size:23px;white-space:nowrap;letter-spacing:.8px}
+  .hero .cta .btn{width:100%}
+  .bar .btn{white-space:nowrap;font-size:15px}
+  .hero{padding-top:26px}
+  .contact img.full{width:240px;justify-self:start}
+}
+@media (max-width:420px){.services{grid-template-columns:1fr}.svc:nth-child(5){grid-column:auto}}
+@media (min-width:861px){.bar{display:none}body{padding-bottom:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.svc{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Paint Hub home"><img src="assets/image-1.png" alt=""><span>Paint Hub</span></a>
+    <nav>
+      <a class="ig-top" href="https://www.instagram.com/paint.hub.bhopal/" target="_blank" rel="noopener" aria-label="Paint Hub on Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a class="li-top" href="https://www.linkedin.com/company/paint-hub/" target="_blank" rel="noopener" aria-label="Paint Hub on LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+      <a class="btn btn-dark btn-sm" href="https://wa.me/918827782827?text=Hi%20Paint%20Hub%2C%20I%20want%20to%20book%20a%20free%20site%20visit">Book free visit</a>
+      <div class="menu" id="menu">
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menuPanel"><i aria-hidden="true"></i>Menu</button>
+        <div class="menu-panel" id="menuPanel">
+          <a class="hot" href="#services">Services</a>
+          <a class="hot" href="#about">About us</a>
+          <a href="#trial">Colour trial</a>
+          <a href="#work">Our work</a>
+          <a href="#process">How it works</a>
+          <a href="#contact">Contact</a>
+          <a href="https://www.instagram.com/paint.hub.bhopal/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.linkedin.com/company/paint-hub/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">Bhopal · Betul · Ujjain · Indore</div>
+        <h1>Colourful Interior. Protected Exterior.</h1>
+        <p class="sub">Paint, textures and waterproofing across Bhopal, Betul, Ujjain and Indore.</p>
+        <div class="cta">
+          <a class="btn btn-dark" href="https://wa.me/918827782827?text=Hi%20Paint%20Hub%2C%20I%20want%20to%20book%20a%20free%20site%20visit">Book free site visit</a>
+          <a class="btn btn-ghost" href="tel:+918827782827">Call +91 88277 82827</a>
+        </div>
+        <ul class="facts">
+          <li>Free site visit</li>
+          <li>All major brands</li>
+          <li>Final quote after visit</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="brands">
+    <div class="wrap">
+      <b>Paints we supply</b>
+      <span>Asian Paints</span><span>Berger</span><span>Nerolac</span><span>Birla Opus</span>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2 class="title">What we do</h2>
+      <p class="lead">Full home or a single wall. Tell us the job, we plan the rest.</p>
+      <div class="services">
+        <div class="svc">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 5l12 10"/><path d="M7 13v14h18V13"/><path d="M13 27v-8h6v8"/></svg>
+          <h3>Interior</h3><p>Rooms, kitchens, ceilings</p>
+        </div>
+        <div class="svc">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="4" width="22" height="24" rx="1"/><path d="M10 10h4M18 10h4M10 16h4M18 16h4M13 28v-6h6v6"/></svg>
+          <h3>Exterior</h3><p>Weather-proof outer walls</p>
+        </div>
+        <div class="svc">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4s8 9 8 15a8 8 0 0 1-16 0c0-6 8-15 8-15z"/><path d="M12 20a4 4 0 0 0 4 4"/></svg>
+          <h3>Waterproofing</h3><p>Terrace, wall, bathroom</p>
+        </div>
+        <div class="svc">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 22c4-8 8 4 12-4s8 4 12-4"/><path d="M4 12c4-8 8 4 12-4s8 4 12-4"/><path d="M4 28h24"/></svg>
+          <h3>Texture &amp; 3D</h3><p>Rustic, sandstone, accent walls</p>
+        </div>
+        <div class="svc">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27 21 11l4 4L9 31"/><path d="m19 13 3-3a3 3 0 0 1 4 4l-3 3"/></svg>
+          <h3>Repair &amp; putty</h3><p>Cracks, patches, damp stains</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="trial">
+    <div class="wrap">
+      <h2 class="title">Try a colour on this house</h2>
+      <p class="lead">Pick a colour family, then a light, medium or deep tone, and watch the walls change. Search by name, or type the exact hex code of any shade from your paint brand catalogue.</p>
+      <div class="trial-grid">
+        <div>
+          <div class="stage">
+            <canvas id="cv" width="1080" height="779" aria-label="House photo that changes colour when you pick a shade"></canvas>
+            <div class="chosen"><i id="chip"></i><span id="cname">Original white</span><small id="chex"></small></div>
+          </div>
+          <div class="trial-actions">
+            <a class="btn btn-dark btn-sm" id="wa" href="https://wa.me/918827782827" target="_blank" rel="noopener">Get a quote for this colour</a>
+            <button class="btn btn-ghost btn-sm" id="cmp" type="button">Hold to compare</button>
+            <button class="btn btn-ghost btn-sm" id="reset" type="button">Reset</button>
+            <label class="custom">Any colour <input type="color" id="custom" value="#e8c46e" aria-label="Pick any colour"></label>
+            <label class="custom">Shade hex <input type="text" id="hexin" maxlength="7" placeholder="#E8C46E" aria-label="Type a hex colour code"></label>
+          </div>
+          <p class="note">Colours look slightly different on every screen. Shade names here are our own approximations. For an exact Asian Paints (or any brand) match, paste its hex code above, and we confirm the real shade code at the free site visit.</p>
+        </div>
+        <div class="pick"><div class="chips" id="gchips" aria-label="Colour family"></div><div class="chips tone" id="tchips" aria-label="Shade depth"></div><input id="q" class="q" type="search" placeholder="Or search a shade: sky, rose, sand..." aria-label="Search shades"><p class="cnt" id="cnt"></p><div class="pal" id="pal" role="group" aria-label="Colour shades"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="work">
+    <div class="wrap">
+      <h2 class="title">Our work</h2>
+      <p class="lead">Finishes from our Bhopal sites. Tap to play.</p>
+      <div class="reels">
+        <div class="reel">
+          <video controls preload="metadata" playsinline poster="assets/image-2.jpg" src="assets/video-1.mp4"></video>
+          <h3>Rustic onsite sampling</h3><p>See the texture on your own wall first</p>
+        </div>
+        <div class="reel">
+          <video controls preload="metadata" playsinline poster="assets/image-3.jpg" src="assets/video-2.mp4"></video>
+          <h3>Natural sandstone 3D</h3><p>Feature wall with accent light</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <h2 class="title">How it works</h2>
+      <p class="lead">Four steps from message to finished wall.</p>
+      <div class="steps">
+        <div class="step"><h3>Book a visit</h3><p>Message or call. Free site visit.</p></div>
+        <div class="step"><h3>Quote</h3><p>We visit, inspect and tell you the final quote.</p></div>
+        <div class="step"><h3>Work</h3><p>Paint and painters arranged. Progress photos on WhatsApp.</p></div>
+        <div class="step"><h3>Handover</h3><p>Final check with you, then handover.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="background:var(--soft)">
+    <div class="wrap about">
+      <div class="about-main">
+        <img class="about-photo" src="assets/image-4.jpg" alt="Yash, founder of Paint Hub" width="210" height="210">
+        <div>
+        <h2 class="title">About us</h2>
+        <p class="lead" style="margin-bottom:0">Paint Hub is a painting and waterproofing team based in Bhopal. We do interior and exterior painting, texture and 3D finishes, putty and repair, and waterproofing. You deal with one person, Yash, from the first visit to the final handover.</p>
+        </div>
+      </div>
+      <div class="cities">
+        <b>We work in</b>
+        <span>Bhopal</span><span>Betul</span><span>Ujjain</span><span>Indore</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:8px">
+    <div class="wrap faq">
+      <h2 class="title">Questions</h2>
+      <details><summary>Is the site visit free?</summary><p>Yes. We visit, inspect and tell you the final quote at no charge.</p></details>
+      <details><summary>Do I have to buy the paint?</summary><p>No. We supply paint from any major brand, in the shade and finish you choose.</p></details>
+      <details><summary>Do you provide only painting or only waterproofing services?</summary><p>Yes, we provide services individually as well.</p></details>
+      <details><summary>Do you do waterproofing too?</summary><p>Yes. Terrace, wall and bathroom seepage fixes are part of our work, and go into the same final quote.</p></details>
+      <details><summary>Which cities do you work in?</summary><p>We are currently providing services across Madhya Pradesh.</p></details>
+      <details><summary>How can I register myself as a contractor?</summary><p>You have to click on the WhatsApp button and share your details. Our team will connect with you shortly.</p></details>
+      <details><summary>Do I need to supervise the painters?</summary><p>No. We coordinate the team and check the work. Message us any time.</p></details>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div>
+        <h2 class="title">Book your free visit</h2>
+        <div class="who">
+          <b>Yash</b>
+          <a href="tel:+918827782827">+91 88277 82827</a>
+          <span style="color:var(--muted)">Bhopal · Betul · Ujjain · Indore</span>
+          <a href="https://www.instagram.com/paint.hub.bhopal/" target="_blank" rel="noopener">@paint.hub.bhopal</a>
+          <a href="https://www.linkedin.com/company/paint-hub/" target="_blank" rel="noopener">LinkedIn: Paint Hub</a>
+        </div>
+        <div class="cta">
+          <a class="btn btn-dark" href="https://wa.me/918827782827?text=Hi%20Paint%20Hub%2C%20I%20want%20a%20quote">WhatsApp us</a>
+          <a class="btn btn-ghost" href="tel:+918827782827">Call</a>
+          <a class="btn btn-ig" href="https://www.instagram.com/paint.hub.bhopal/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg> Instagram</a>
+          <a class="btn btn-li" href="https://www.linkedin.com/company/paint-hub/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg> LinkedIn</a>
+        </div>
+      </div>
+      <img class="full" src="assets/image-5.png" alt="Paint Hub - Painting &amp; Waterproofing Solution">
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 Paint Hub. Bhopal, Betul, Ujjain, Indore. Brand names belong to their respective owners.</div></footer>
+
+<div class="bar">
+  <a class="btn btn-ig" href="https://www.instagram.com/paint.hub.bhopal/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+  <a class="btn btn-li" href="https://www.linkedin.com/company/paint-hub/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+  <a class="btn btn-ghost" href="tel:+918827782827">Call</a>
+  <a class="btn btn-dark" href="https://wa.me/918827782827?text=Hi%20Paint%20Hub%2C%20I%20want%20to%20book%20a%20free%20site%20visit">WhatsApp</a>
+</div>
+
+<script>
+(function(){
+  var FAM=[
+   ["Whites & creams",[["#F5F2EA","Soft White"],["#F1E9D2","Cream"],["#EADFC0","Vanilla"],["#E8DCC8","Ivory Sand"],["#E3D5BE","Oat"],["#D9CDB8","Parchment"],["#EFE6E0","Blush White"],["#E6E8E6","Mist"]]],
+   ["Yellows",[["#F9E79F","Butter"],["#F7DC6F","Sunshine"],["#F4D03F","Marigold"],["#F5C242","Saffron"],["#E9C46A","Mustard Sand"],["#D4A72C","Turmeric"],["#EDD9A3","Straw"],["#F2E394","Lime Cream"]]],
+   ["Oranges & peach",[["#F8C9A0","Peach"],["#F4A97F","Apricot"],["#EE9B6B","Soft Orange"],["#E8833A","Tangerine"],["#D96C2B","Burnt Orange"],["#F2B5A0","Salmon"],["#E07B5F","Light Terracotta"],["#C65D3B","Terracotta"]]],
+   ["Reds & pinks",[["#F4C6D0","Baby Pink"],["#EFA9B8","Rose"],["#E58B9C","Rose Bud"],["#D9667A","Dusty Rose"],["#C94C5C","Coral Red"],["#B5333D","Brick Red"],["#9E2A2B","Maroon"],["#F2D4D7","Blush"]]],
+   ["Greens",[["#DDEBC8","Pistachio"],["#C5DDB0","Pale Lime"],["#D3E4CD","Mint"],["#A9CBA0","Sage"],["#8DB580","Fern"],["#6E9E73","Leaf"],["#4F8A6B","Emerald"],["#2F6F55","Pine"]]],
+   ["Blues",[["#DCEBF4","Sky"],["#BFDDEB","Baby Blue"],["#A9D6D0","Aqua"],["#9CC7DE","Powder Blue"],["#6FAAD1","Cornflower"],["#4A8DBF","Azure"],["#2F6E9E","Ocean"],["#1F4E79","Navy"]]],
+   ["Purples",[["#E6DDF0","Lavender Mist"],["#D3C2E6","Lilac"],["#BBA3D6","Orchid"],["#A084C4","Violet"],["#8765B0","Grape"],["#6A4C93","Plum"],["#E5C9DE","Mauve Pink"],["#C9A0C2","Mauve"]]],
+   ["Greys & browns",[["#E4E4E4","Silver"],["#CFCFCF","Ash"],["#B5B5B5","Stone Grey"],["#8F9396","Slate"],["#5E6368","Charcoal"],["#D7C4A6","Sand"],["#B89B78","Camel"],["#8C6A4A","Mocha"],["#6B4C35","Coffee"]]]
+  ];
+  (function(){
+    function hsl(h,sa,l){sa/=100;l/=100;var a=sa*Math.min(l,1-l);function f(n){var k=(n+h/30)%12;var c=l-a*Math.max(-1,Math.min(k-3,9-k,1));return Math.round(255*c).toString(16).padStart(2,'0')}return ('#'+f(0)+f(8)+f(4)).toUpperCase()}
+    var tones=['Whisper','Pearl','Frost','Soft','Light','Bright','Classic','Rich','Warm','Deep','Dusk','Midnight'];
+    var L=[94,89,84,78,72,66,60,54,48,42,36,30];
+    var fams=[['Reds',0,52],['Rose',345,48],['Pinks',328,50],['Coral',12,58],['Oranges',24,62],['Peach tones',30,55],['Ambers',40,62],['Golds',50,60],['Limes',76,42],['Fresh greens',120,36],['Teals',170,38],['Aquas',186,42],['Sky blues',202,50],['Royal blues',222,48],['Indigos',242,40],['Purples',272,38],['Magentas',302,38],['Earth browns',26,32],['Warm greys',36,10],['Cool greys',210,9]];
+    fams.forEach(function(f){
+      var arr=tones.map(function(t,i){var sa=f[2];if(i<3)sa=sa*0.55;return [hsl(f[1],sa,L[i]),f[0].replace(/s$/,'')+' '+t]});
+      FAM.push(['More '+f[0].toLowerCase()+' (12)',arr]);
+    });
+  })();
+  var cv=document.getElementById('cv'),ctx=cv.getContext('2d');
+  var W=cv.width,H=cv.height,orig,mask,fac,out;
+  var chip=document.getElementById('chip'),cname=document.getElementById('cname'),chex=document.getElementById('chex'),wa=document.getElementById('wa');
+  function hexToRgb(h){return [parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)]}
+  function paint(hex){
+    if(!orig)return;
+    var c=hexToRgb(hex),o=out.data,d=orig.data,i,p,m,f;
+    for(p=0,i=0;p<W*H;p++,i+=4){
+      m=mask[p];
+      if(m===0){o[i]=d[i];o[i+1]=d[i+1];o[i+2]=d[i+2];continue}
+      f=fac[p];m=m/255;
+      o[i]=d[i]*(1-m)+c[0]*f*m;o[i+1]=d[i+1]*(1-m)+c[1]*f*m;o[i+2]=d[i+2]*(1-m)+c[2]*f*m;
+    }
+    ctx.putImageData(out,0,0);
+  }
+  function pick(hex,name,btn){
+    curHex=hex;paint(hex);chip.style.background=hex;cname.textContent=name;chex.textContent=hex.toUpperCase();setMark();
+    var t='Hi Paint Hub, I tried '+name+' ('+hex.toUpperCase()+') on the colour trial on your website. Please share a quote.';
+    wa.href='https://wa.me/918827782827?text='+encodeURIComponent(t);
+  }
+  var pal=document.getElementById('pal'),gch=document.getElementById('gchips'),tch=document.getElementById('tchips'),q=document.getElementById('q'),cnt=document.getElementById('cnt');
+  var byName={};FAM.forEach(function(f){byName[f[0]]=f[1]});
+  var GROUPS=[
+   ['Whites & creams','#EADFC0',['Whites & creams']],
+   ['Yellows & golds','#F4D03F',['Yellows','More ambers (12)','More golds (12)']],
+   ['Orange & peach','#E8833A',['Oranges & peach','More coral (12)','More oranges (12)','More peach tones (12)']],
+   ['Reds & pinks','#C94C5C',['Reds & pinks','More reds (12)','More rose (12)','More pinks (12)']],
+   ['Greens','#6E9E73',['Greens','More limes (12)','More fresh greens (12)','More teals (12)']],
+   ['Blues','#4A8DBF',['Blues','More aquas (12)','More sky blues (12)','More royal blues (12)','More indigos (12)']],
+   ['Purples','#8765B0',['Purples','More purples (12)','More magentas (12)']],
+   ['Greys & browns','#8F9396',['Greys & browns','More earth browns (12)','More warm greys (12)','More cool greys (12)']]
+  ];
+  function lum(h){var c=hexToRgb(h);return .299*c[0]+.587*c[1]+.114*c[2]}
+  GROUPS.forEach(function(g){
+    var seen={},arr=[];
+    g[2].forEach(function(k){(byName[k]||[]).forEach(function(c){var u=c[0].toUpperCase();if(!seen[u]){seen[u]=1;arr.push([u,c[1],lum(u)])}})});
+    arr.sort(function(x,y){return y[2]-x[2]});g.push(arr);
+  });
+  var TONES=[['All',0,999],['Light',185,999],['Medium',120,185],['Deep',0,120]];
+  var gi=0,ti=0,curHex=null;
+  function setMark(){pal.querySelectorAll('.sw button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.hex===curHex?'true':'false')})}
+  function drawChips(){
+    gch.innerHTML='';
+    GROUPS.forEach(function(g,i){
+      var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',(!q.value&&i===gi)?'true':'false');
+      b.innerHTML='<i style="background:'+g[1]+'"></i>'+g[0];
+      b.addEventListener('click',function(){q.value='';gi=i;if(i===0)ti=0;render()});gch.appendChild(b);
+    });
+    tch.innerHTML='';
+    TONES.forEach(function(t,i){
+      var b=document.createElement('button');b.type='button';b.textContent=t[0];b.setAttribute('aria-pressed',i===ti?'true':'false');
+      b.addEventListener('click',function(){ti=i;render()});tch.appendChild(b);
+    });
+    tch.style.display=(q.value||gi===0)?'none':'flex';
+  }
+  function render(){
+    drawChips();pal.innerHTML='';
+    var t=q.value.trim().toLowerCase(),list;
+    if(t){list=[];GROUPS.forEach(function(g){g[3].forEach(function(c){if(c[1].toLowerCase().indexOf(t)>-1||g[0].toLowerCase().indexOf(t)>-1)list.push(c)})})}
+    else{var T=TONES[ti];list=GROUPS[gi][3].filter(function(c){return gi===0||(c[2]>=T[1]&&c[2]<T[2])})}
+    var row=document.createElement('div');row.className='sw';
+    list.forEach(function(c){
+      var b=document.createElement('button');b.type='button';b.style.background=c[0];b.title=c[1];b.dataset.hex=c[0];b.setAttribute('aria-label',c[1]);b.setAttribute('aria-pressed','false');
+      b.addEventListener('click',function(){pick(c[0],c[1],b)});row.appendChild(b);
+    });
+    if(!list.length){row.innerHTML='<p class="cnt">No shade found. Try another word.</p>'}
+    pal.appendChild(row);cnt.textContent=list.length+' shades'+(t?' found':' in this set');setMark();
+  }
+  q.addEventListener('input',render);
+  var hx=document.getElementById('hexin');
+  hx.addEventListener('input',function(){
+    var v=hx.value.trim();if(v&&v[0]!=='#')v='#'+v;
+    if(/^#[0-9a-fA-F]{6}$/.test(v)){document.getElementById('custom').value=v.toLowerCase();pick(v.toUpperCase(),'Shade '+v.toUpperCase(),null)}
+  });
+  var cmp=document.getElementById('cmp');
+  function showOrig(){if(orig&&curHex)ctx.putImageData(orig,0,0)}
+  function showNew(){if(curHex)paint(curHex)}
+  ['pointerdown'].forEach(function(e){cmp.addEventListener(e,function(ev){ev.preventDefault();showOrig()})});
+  ['pointerup','pointerleave','pointercancel'].forEach(function(e){cmp.addEventListener(e,showNew)});
+  render();
+  document.getElementById('custom').addEventListener('input',function(e){pick(e.target.value,'Custom colour',null)});
+  document.getElementById('reset').addEventListener('click',function(){
+    curHex=null;if(orig)ctx.putImageData(orig,0,0);setMark();chip.style.background='#fff';cname.textContent='Original white';chex.textContent='';
+    wa.href='https://wa.me/918827782827';
+  });
+  function load(src){return new Promise(function(res,rej){var im=new Image();im.onload=function(){res(im)};im.onerror=rej;im.src=src})}
+  Promise.all([load('assets/image-6.jpg'),load('assets/image-7.png')]).then(function(r){
+    ctx.drawImage(r[0],0,0,W,H);orig=ctx.getImageData(0,0,W,H);
+    var t=document.createElement('canvas');t.width=W;t.height=H;var tc=t.getContext('2d');tc.drawImage(r[1],0,0,W,H);
+    var md=tc.getImageData(0,0,W,H).data;mask=new Uint8Array(W*H);fac=new Float32Array(W*H);
+    for(var p=0,i=0;p<W*H;p++,i+=4){
+      mask[p]=md[i];
+      var L=.299*orig.data[i]+.587*orig.data[i+1]+.114*orig.data[i+2];
+      fac[p]=Math.pow(Math.min(Math.max(L/195,.3),1.12),1.15);
+    }
+    out=ctx.createImageData(W,H);for(var a=3;a<out.data.length;a+=4)out.data[a]=255;
+  }).catch(function(){});
+})();
+</script>
+<script>
+(function(){
+  var m=document.getElementById('menu'),b=document.getElementById('menuBtn');
+  function set(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
+  b.addEventListener('click',function(e){e.stopPropagation();set(!m.classList.contains('open'))});
+  document.addEventListener('click',function(e){if(!m.contains(e.target))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+  m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false)})});
+})();
+</script>
+</body>
+</html>
